@@ -5,7 +5,7 @@
 ---
 
 <p align="center">
-  <img src="./baby-zhengtao-lan.gif" width="1200" alt="Baby: Zhengtao Lan，配一朵线描玫瑰">
+  <img src="./baby-zhengtao-lan-blue.gif" width="1200" alt="Baby: Zhengtao Lan，配一朵线描玫瑰">
 </p>
 
 ---
