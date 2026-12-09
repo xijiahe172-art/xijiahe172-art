@@ -12,7 +12,7 @@
 
 ## **Hi！我叫 Jay 😋**
 
-这是 **Liztide.baby** 的GitHub主页
+这是 **Liztide.baby** 的**GitHub**主页
 
 我和我的 baby 都是热爱 **Coding** 的 19 岁 boy 🤓
 
